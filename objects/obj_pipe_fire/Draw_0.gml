@@ -1,0 +1,1 @@
+draw_sprite_ext(sprite_index, 1, shakex, shakey, image_xscale, image_yscale, 0, image_blend, 1)	

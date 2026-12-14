@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"Jump13_1_",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":0.15068027,
+  "exportDir":"",
+  "name":"Jump13_1_",
+  "parent":{
+    "name":"sfx",
+    "path":"folders/sfx.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"Jump13_1_.wav",
+  "volume":0.6,
+}
